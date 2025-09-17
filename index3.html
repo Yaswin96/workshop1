@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yaswin</title>
+    <style>
+        .grid{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: 150px;
+
+        }
+        .item{
+            background-color: rgb(214, 9, 9);
+            color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .item1{
+            grid-column: span 2;
+            grid-row: span 2;
+            background-color: blue;
+        }
+        .item2{
+            grid-column: span 2;
+            grid-row: span 2;
+            background-color: #5b0c93;
+        }
+        .item4{
+            grid-column: span 1;
+            grid-row: span 1;
+            background-color: #36fa33;
+        }
+        .item5{
+            grid-column: span 1;
+            grid-row: span 1;
+            background-color: #dd42c6;
+        }
+        .item6{
+            grid-column: span 1;
+            grid-row: span 1;
+            background-color: #4ccfec;
+        }
+    </style>
+</head>
+<body>
+<div class="grid">
+    <div class="item item1">1</div>
+    <div class="item item2">2</div>
+    <div class="item item3">3</div>
+    <div class="item item4">4</div>
+    <div class="item item5">5</div>
+    <div class="item item6">6</div>
+
+</div>
+</body>
+</html>
